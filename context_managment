@@ -1,0 +1,9 @@
+occ-rentals/
+├── AGENTS.md              # root — product summary, Car vs Vehicle Unit, golden rule
+├── opencode.json          # auto-loads invariants.md, sets up Context7
+├── docs/
+│   ├── tasks.md           # the plan (from Claude) + a "Decisions" section at the bottom
+│   ├── invariants.md      # the "never automate" rules — read before risky changes
+│   └── domain-rules.md    # vehicle model, statuses, availability, pricing, RBAC, billing — one file, headed sections
+├── backend/AGENTS.md      # Express/Prisma/Passport commands + conventions
+└── frontend/AGENTS.md     # component lib + icon convention, "never expose plate numbers"
